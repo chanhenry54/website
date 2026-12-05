@@ -44,6 +44,7 @@ export const work: WorkEntry[] = [
     company: "MongoDB",
     role: "Software Engineer Intern → Software Engineer",
     period: "Jun 2021 – Oct 2024",
+    location: "San Francisco Bay Area",
     summary:
       "Software engineer on Atlas Online Archiving, after a summer internship on the Data Platforms team.",
     highlights: [
