@@ -100,7 +100,7 @@ export const projects: ProjectEntry[] = [
     title: "Bobabit",
     period: "Oct 2018",
     summary: "An arcade game about catching milk tea toppings, built at SD Hacks 2018.",
-    highlights: ["Built with Pygame and deployed to Heroku."],
+    highlights: ["Team project built in Python with Pygame."],
     tech: ["Python", "Pygame", "Heroku"],
     sections: [
       {

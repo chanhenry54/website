@@ -41,7 +41,7 @@ export const work: WorkEntry[] = [
   {
     slug: "mongodb",
     company: "MongoDB",
-    role: "Software Engineer",
+    role: "Software Engineer Intern → Software Engineer",
     period: "Jun 2021 – Oct 2024",
     summary:
       "Software engineer on Atlas Online Archiving, after a summer internship on the Data Platforms team.",
@@ -74,7 +74,7 @@ export const work: WorkEntry[] = [
   {
     slug: "sdsc",
     company: "San Diego Supercomputer Center",
-    role: "Software Engineer Lead",
+    role: "Software Engineer Intern → Software Engineer Lead",
     period: "Oct 2019 – Dec 2020",
     summary:
       "Built internal tools and customer-facing sites for Research Data Services, first as an intern and then leading a team of interns.",
