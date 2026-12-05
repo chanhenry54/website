@@ -3,6 +3,26 @@ import type { ProjectEntry } from "./types";
 // Listed in the order shown on /projects (most recent first).
 export const projects: ProjectEntry[] = [
   {
+    slug: "soundscape",
+    title: "Soundscape",
+    period: "2025",
+    summary:
+      "An app that uses real-world context and AI to generate music attuned to your surroundings, built by a team of five at Niantic Spatial's first company-wide hackathon.",
+    highlights: [
+      "Featured by Niantic Spatial in its hackathon recap.",
+      "Designed and developed from the ground up.",
+    ],
+    tech: [],
+    sections: [
+      {
+        heading: "Overview",
+        paragraphs: [
+          "Soundscape adds an auditory layer to places like theme parks, exhibits or an everyday walk outside by generating music that fits where you are. Possible uses range from tourism to entertainment to education.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "handoff",
     title: "Handoff",
     period: "Feb 2021",

@@ -8,8 +8,9 @@ export const work: WorkEntry[] = [
     company: "Niantic Spatial (formerly Niantic)",
     role: "Software Engineer",
     period: "Oct 2024 – Present",
+    location: "San Francisco Bay Area",
     summary:
-      "Software engineer on Product Foundations at Niantic Spatial, building the flagship Scaniverse product, after starting on Niantic's AR Mapping team.",
+      "Software engineer on Product Foundations at Niantic Spatial, building the flagship Scaniverse product. I joined Niantic's AR Mapping team before Niantic Spatial spun out from Niantic in May 2025.",
     highlights: [
       "Shipped 0-to-1 core functionality and user flows for Scaniverse, generating signups from 1000+ enterprise customers and powering 300+ customer demos.",
       "Launched the company's first Stripe-integrated subscription system, including billing, credit allocation and entitlement management, generating $4K MRR.",
@@ -59,6 +60,7 @@ export const work: WorkEntry[] = [
           "Led the initiative to support Atlas Online Archives as a queryable data source in federated database instances for 500+ customers.",
           "Built Azure storage support for Online Archives, increasing cloud storage accessibility and flexibility for hundreds of customers.",
           "Enhanced observability by adding alert coverage and standardizing incident runbooks, reducing SLA resolution times by 20%.",
+          "Helped onboard new engineers and interns to the team's codebase and system architecture.",
         ],
       },
       {
@@ -109,6 +111,7 @@ export const work: WorkEntry[] = [
     summary: "Software engineering intern on the IT Service Management team.",
     highlights: [
       "Implemented Outlook calendar integration for IT appointment scheduling using Microsoft Azure spoke connections.",
+      "Competed in two company hackathons: a finalist in the first and first place in the second.",
     ],
     tech: ["JavaScript", "React", "Angular", "Microsoft Azure"],
     sections: [
