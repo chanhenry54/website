@@ -44,7 +44,7 @@ export const work: WorkEntry[] = [
     company: "MongoDB",
     role: "Software Engineer Intern → Software Engineer",
     period: "Jun 2021 – Oct 2024",
-    location: "San Francisco Bay Area",
+    location: "San Francisco Bay Area / Remote",
     summary:
       "Software engineer on Atlas Online Archiving, after a summer internship on the Data Platforms team.",
     highlights: [
@@ -55,7 +55,7 @@ export const work: WorkEntry[] = [
     tech: ["Java", "Go", "TypeScript", "JavaScript", "React", "MongoDB", "Google Pub/Sub"],
     sections: [
       {
-        heading: "Software Engineer, Atlas Online Archiving · Aug 2022 – Oct 2024",
+        heading: "Software Engineer, Atlas Online Archiving · Aug 2022 – Oct 2024 · San Francisco Bay Area",
         paragraphs: [
           "Launched optional expiration configuration for datasets created by data lake pipelines, automating deletion of thousands of old datasets.",
           "Led the initiative to support Atlas Online Archives as a queryable data source in federated database instances for 500+ customers.",
@@ -65,7 +65,7 @@ export const work: WorkEntry[] = [
         ],
       },
       {
-        heading: "Software Engineer Intern, Data Platforms · Jun 2021 – Aug 2021",
+        heading: "Software Engineer Intern, Data Platforms · Jun 2021 – Aug 2021 · Remote",
         paragraphs: [
           "Built a hub for hundreds of development notifications from data pipelines, making it easier for data analysts to self-serve.",
           "Integrated the microservice architecture with Google Pub/Sub to improve system scalability and modularity.",
