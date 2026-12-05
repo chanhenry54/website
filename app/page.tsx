@@ -1,14 +1,15 @@
 import Link from "next/link";
 import { projects } from "@/content/projects";
+import { site } from "@/content/site";
 import { work } from "@/content/work";
 
 export default function Home() {
   return (
     <div className="flex flex-col gap-14">
       <header className="flex flex-col gap-4">
-        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">Henry Chan</h1>
+        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">{site.name}</h1>
         <p className="max-w-xl text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-          TODO: A short intro: what you do, what you&apos;re interested in.
+          {site.intro}
         </p>
       </header>
 
